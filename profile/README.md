@@ -2,7 +2,9 @@
   <a href="https://k3gamesstudio.com"><img src="https://k3gamesstudio.com/assets/k3-logo.jpg" alt="K3 Games Studio" width="640"></a>
 </p>
 
-<h3 align="center">Estúdio brasileiro de jogos casuais e de aventura</h3>
+<h3 align="center">Indie game studio: puzzle, RPG, tower defense &amp; more.<br>Casual games, easy to start, hard to put down.</h3>
+
+<p align="center">1 dev + a studio of AI agents. Real QA team: my wife and son.</p>
 
 <p align="center">
   <a href="https://k3gamesstudio.com">Site</a> ·
